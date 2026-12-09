@@ -1,7 +1,7 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:212225040176
-# Name:Karthik J
+# Reg No:212225230170
+# Name:Mathiyazhagan A
 # Date:1-12-2026
 
 
